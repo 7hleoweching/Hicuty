@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Nagaland Ai",
+    "slug": "nagaland-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "konyaklearn",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.konyaklearn.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF9F5",
+        "foregroundImage": "./assets/images/icon.png"
+      },
+      "package": "com.konyaklearn.app",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFF9F5",
+          "dark": {
+            "backgroundColor": "#1A1412",
+            "image": "./assets/images/splash-icon.png"
+          }
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4f5f006f-526e-49ac-8e76-9ac78225e0e3"
+      }
+    }
+  }
+}
